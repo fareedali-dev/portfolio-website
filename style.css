@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+#nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: #222;
+    padding: 1.8rem 2rem;
+}
+
+#nav>.logo>h1 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #f39c12;
+}
+
+#nav>.links>ul {
+    list-style-type: none;
+
+}
+
+#nav>.links>ul>li {
+    display: inline;
+    padding: 1rem;
+
+}
+
+#nav>.links>ul>li>a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1.2rem;
+    align-items: center;
+}
+#nav>.links>ul>li>a:hover{
+    color: #f39c12;
+}
+
+#main {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+    line-height: 1.6;
+}
+
+.pa {
+    text-align: center;
+    color: #fff;
+    padding-top: 1.2rem;
+}
+
+.pa>h2 {
+    font-size: 1.7rem;
+    margin-bottom: 2rem;
+}
+
+.pa>p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.pa>button {
+    background-color: #f39c12;
+    color: #fff;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 1rem;
+}
+.pa>button:hover {
+    background-color: #c0821e;
+
+}
+
+#main2 {
+    display: flex;
+    justify-content: space-around;
+    margin: 2rem 0;
+}
+
+#main3 {
+    margin: 2rem 0;
+    text-align: center;
+
+}
+
+#main3>.div1>h2 {
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+#main3>.div2,
+#main3>.div3 {
+    background-color: #222;
+    padding: 1rem;
+    margin: 1rem auto;
+    border-radius: 8px;
+    max-width: 400px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    color: #fff;
+}
+
+#about {
+    background-color: #222;
+    padding: 1.2rem 0 0 20rem;
+}
+
+#about>.text1>h2 {
+    font-size: 3rem;
+    color: white;
+    margin-bottom: 2rem;
+}
+
+#about>.text1>p {
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+#about>.text2>h3 {
+    font-size: 18.72px;
+    color: #fff;
+}
+
+#about>.text2>p {
+    font-size: 18.72px;
+    color: #fff;
+    margin-bottom: 16px;
+
+}
+
+#portfolio {
+    margin-top: 5rem;
+}
+
+#portfolio>.port>h2 {
+    color: #fff;
+    font-size: 2.5rem;
+    padding: 2rem;
+}
+
+.images {
+    display: flex;
+    justify-content: space-around;
+    margin: 0 2rem 0 2rem;
+}
+
+.images>.img1,
+.images>.img2,
+.images>.img3,
+.images>.img4 {
+    border: none;
+    border-radius: 5px;
+}
+
+.images>.img2,
+.images>.img4 {
+    background-color: #fff;
+}
+
+.images>.img1>img,
+.images>.img2>img,
+.images>.img3>img,
+.images>.img4>img {
+    border-radius: 5px;
+}
+
+#contact {
+    background-color: #222;
+    align-items: center;
+    text-align: center;
+}
+
+#contact>.c-text>.co>h2 {
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #fff;
+}
+
+#contact>.c-text>.form {
+    max-width: 500px;
+    margin-left: 25rem;
+    background: #333;
+    padding: 2rem 3rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#contact>.c-text>.form>input {
+    width: 100%;
+    padding: 1rem 10rem 1rem 1rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    background: #444;
+    margin-bottom: 2rem;
+}
+
+#contact>.c-text>.form>textarea {
+    width: 100%;
+    padding: 1rem 10rem 1rem 1rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    background: #444;
+    height: 10rem;
+    margin-bottom: 2rem;
+
+}
+
+#contact>.c-text>.form>button {
+    background: #f39c12;
+    color: #fff;
+    padding: 1rem;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 5px;
+    width: 100%;
+}
+footer{
+    padding: 1.5rem;
+
+    background-color:black
+}
+footer>p{
+    font-size: 1.2rem;
+    color: #fff;
+    
+    text-align: center;
+}
